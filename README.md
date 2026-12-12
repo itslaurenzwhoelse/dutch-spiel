@@ -9,3 +9,6 @@ Das Kartenspiel Dutch mit unseren Hausregeln, zum Spielen im Browser.
 - Alleine: Übungsspiel gegen Computergegner.
 
 Dieses Repository enthält nur das fertig gebaute Spiel (`index.html`).
+
+**English:** The game is also available in English. It starts in your device's language;
+switch any time with DE/EN.
