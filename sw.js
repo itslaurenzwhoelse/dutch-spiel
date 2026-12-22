@@ -1,7 +1,7 @@
 // Service Worker: das Spiel startet auch ohne Internet (Übungsspiel gegen Computer).
 // Strategie: erst Netz (damit Updates sofort ankommen), sonst Zwischenspeicher.
 // Schriften von Google: erst Zwischenspeicher, sonst Netz.
-const VERSION = 'baa62494a629';
+const VERSION = '348f4750c33f';
 const CACHE = `dutch-${VERSION}`;
 const CORE = ['./', './index.html', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png', './icons/apple-touch-icon.png'];
 
